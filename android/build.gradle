@@ -114,7 +114,7 @@ android {
     }
 
     dependencies {
-        implementation 'com.giphy.sdk:ui:2.5.2'
+        implementation 'com.giphy.sdk:ui:2.5.4'
     }
 
     buildFeatures {

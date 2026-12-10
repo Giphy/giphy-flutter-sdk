@@ -1,3 +1,14 @@
+## 2.0.1
+
+### Native SDKs
+
+- Giphy Android SDK [v2.5.4](https://github.com/Giphy/giphy-android-sdk/releases/tag/v2.5.4)
+- Giphy iOS SDK [v2.4.0](https://github.com/Giphy/giphy-ios-sdk/releases/tag/2.4.0)
+
+### Bug Fixes
+- Android: includes native SDK fixes for GIF/WebP animation and Android 13 Parcelable crashes in R8-optimized builds,
+  along with narrower consumer keep rules.
+
 ## 2.0.0
 
 ### Native SDKs
