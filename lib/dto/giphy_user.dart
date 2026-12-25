@@ -63,7 +63,7 @@ class GiphyUser {
   /// The YouTube channel URL of the user.
   final String? youtubeUrl;
 
-  /// Supress chrome
+  /// Suppress chrome
   final bool isSuppressChrome;
 
   /// The user's website URL.

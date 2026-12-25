@@ -40,7 +40,7 @@ class GiphySettings {
   /// If true, shows the suggestions bar.
   final bool showSuggestionsBar;
 
-  /// If true, allows to create animated text results for search queries where there are no matching results in GIPHY's library.
+  /// If true, allows creating animated text results for search queries where there are no matching results in GIPHY's library.
   final bool enableDynamicText;
 
   /// A file format for the grid.
